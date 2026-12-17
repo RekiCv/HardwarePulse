@@ -49,3 +49,5 @@ La app usa el plugin Android Gradle 8.7.3 y Kotlin 2.0.21. No necesita dependenc
 - Android no permite a una app ordinaria leer el uso global fiable de CPU; por eso se indica como no disponible.
 - La prueba de audio emite un tono breve, la de vibración un pulso, y la pantalla cambia entre negro, blanco, rojo, verde y azul tocándola.
 - Al compartir se limpia el primer URL HTTP(S) del texto; los parámetros UTM y los identificadores comunes de clic se eliminan antes de copiar.
+
+## Esta app esta en fase beta y se ha utilizado IA durante el desarrollo
